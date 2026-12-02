@@ -1,0 +1,7 @@
+
+Income: 100000.0
+Expense: 10000.0
+Income: 100000.0
+Expense: 10000.0
+Income: 10000.0
+Expense: 1000.0
